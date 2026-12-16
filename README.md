@@ -2,6 +2,8 @@
 
 A Google Sheets and Google Apps Script-based automation system designed to manage recurring tasks, monitor employee completion, notify managers about missed deadlines, and escalate overdue tasks to leadership based on predefined SLA rules.
 
+🔗 [Live Demo Google Sheet (View Only)](https://docs.google.com/spreadsheets/d/1oALieiETWYIkiRAzBU1Q6HeSpzCzyDHqIjvzrRziTlI/edit?usp=sharing)
+
 ## Project Features
 
 - Automated recurring task scheduling (Daily, 7-day, 15-day, and 30-day cycles).
